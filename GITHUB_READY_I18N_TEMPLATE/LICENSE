@@ -1,0 +1,58 @@
+MIT License
+
+Copyright (c) 2024 Unity I18n Template Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Font Licensing
+
+This software uses fonts that are subject to their own licensing terms:
+
+### Noto Fonts (Google)
+- License: SIL Open Font License 1.1
+- Source: https://fonts.google.com/noto
+- Used for: Thai, Chinese Traditional, Korean, and Japanese language support
+- License URL: https://scripts.sil.org/OFL
+
+### Other Fonts
+Users are responsible for ensuring proper licensing of any additional fonts used with this template system. The template system itself does not include font files - users must download and configure fonts separately according to the Font Setup Guide.
+
+## Usage Rights
+
+This template may be used in:
+- Personal projects (free)
+- Commercial projects (free) 
+- Open source projects (free)
+- Educational projects (free)
+- Modified and redistributed (with attribution)
+
+## Attribution
+
+While not required, attribution is appreciated:
+"Internationalization powered by Unity I18n Template"
+
+## Disclaimer
+
+This software is provided as a template and starting point for Unity internationalization. Users are responsible for:
+- Proper font licensing for their use case
+- Translation accuracy and cultural appropriateness  
+- Testing on target platforms and devices
+- Compliance with applicable laws and regulations
+
+The contributors make no warranties about the completeness, reliability, or accuracy of the translations, fonts, or software functionality.
